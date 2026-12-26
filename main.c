@@ -5,13 +5,11 @@ int gcd(int a, int b)
     /* TODO: 再帰呼び出しで最大公約数を返す */
     if(b==0)
     {
-        return a;
+       return a ;
     }
     else
     {
-       a = b;
-       b = a%b;
-        return 0;
+      return gcd(b, a%b);
     }
     return 0;
 }
