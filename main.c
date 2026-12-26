@@ -11,6 +11,7 @@ int gcd(int a, int b)
     {
        a = b;
        b = a%b;
+        return 0;
     }
     return 0;
 }
